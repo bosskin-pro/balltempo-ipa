@@ -13,6 +13,22 @@
 					<key>url</key>
 					<string>https://github.com/bosskin-pro/balltempo-ipa/releases/download/v1.1/balltempo.1.1.ipa</string>
 				</dict>
+				<dict>
+					<key>kind</key>
+					<string>display-image</string>
+					<key>needs-shine</key>
+					<false/>
+					<key>url</key>
+					<string>https://bosskin.ru/app-icons/balltempo.png</string>
+				</dict>
+				<dict>
+					<key>kind</key>
+					<string>full-size-image</string>
+					<key>needs-shine</key>
+					<false/>
+					<key>url</key>
+					<string>https://bosskin.ru/app-icons/balltempo.png</string>
+				</dict>
 			</array>
 			<key>metadata</key>
 			<dict>
